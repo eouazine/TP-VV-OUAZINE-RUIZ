@@ -1,4 +1,4 @@
-# TP Vérification & Validation : TinyDB
+# TP Vérification & Validation : TinyDB - Ouazine Elias & François Ruiz
 
 Ce dépôt est une copie de [TinyDB](https://github.com/msiemens/tinydb) 4.9.0, une petite base de données orientée documents écrite en Python pur. Nous l'utilisons comme logiciel cible pour un TP de Vérification & Validation.
 
